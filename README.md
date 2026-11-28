@@ -239,6 +239,10 @@ A private address, such as one in the 10, 172.16 to 172.31, or 192.168 ranges, o
 
 A public result only matters if the indicator actually touched your own environment. Before running a lookup, confirm in your own logs that the IOC was seen, and note the host, the time window, and the direction of the traffic or how the file arrived. Running lookups for indicators from a forwarded alert with no local sighting spends limited API quota on checks that cannot change any decision, and it fills the ticket with results that belong to someone else's environment.
 
+### When a rerun changes the score
+
+A fresh lookup on the same IOC can return a different score from the first run. That usually means new detections or new reports landed since the first check, not that the first result was wrong. Keep both reports and note both timestamps in the ticket, so the change has a record. If the score moved across an escalation line, say so plainly and act on the newer result. Do not overwrite the old report with the new one: the first result is part of the timeline.
+
 ---
 
 ## IOC Types Supported
