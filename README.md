@@ -243,6 +243,11 @@ A public result only matters if the indicator actually touched your own environm
 
 A fresh lookup on the same IOC can return a different score from the first run. That usually means new detections or new reports landed since the first check, not that the first result was wrong. Keep both reports and note both timestamps in the ticket, so the change has a record. If the score moved across an escalation line, say so plainly and act on the newer result. Do not overwrite the old report with the new one: the first result is part of the timeline.
 
+### When a score sits on a line
+
+A score just above or below a level line, such as 74 or 75, is the least certain result in the run. Read the reasons behind it before deciding which side it falls on: a score built on one source because the other failed, or on old data, can move with one new report. Note the exact score, the level line it sits near, and which sources were behind it, and rerun the lookup when the decision depends on that line instead of treating the number as final.
+
+
 ---
 
 ## IOC Types Supported
