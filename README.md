@@ -247,6 +247,10 @@ A fresh lookup on the same IOC can return a different score from the first run. 
 
 A score just above or below a level line, such as 74 or 75, is the least certain result in the run. Read the reasons behind it before deciding which side it falls on: a score built on one source because the other failed, or on old data, can move with one new report. Note the exact score, the level line it sits near, and which sources were behind it, and rerun the lookup when the decision depends on that line instead of treating the number as final.
 
+### When the two sources disagree
+
+VirusTotal and AbuseIPDB can disagree on the same IP, with one clean and the other flagged. That is not an error in either source. VirusTotal counts detections tied to the address, while AbuseIPDB counts reports from people who saw abuse from it, so the two measure different things. Read both reasons before deciding. A high abuse confidence with no engine detections still means the address has been reported for real activity, and detections with no abuse reports can point to a file hosted on a shared address. Note which source said what in the ticket, check your own logs for the same window, and escalate on the stronger signal when your own logs confirm the traffic.
+
 
 ---
 
