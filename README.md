@@ -252,6 +252,10 @@ A score just above or below a level line, such as 74 or 75, is the least certain
 VirusTotal and AbuseIPDB can disagree on the same IP, with one clean and the other flagged. That is not an error in either source. VirusTotal counts detections tied to the address, while AbuseIPDB counts reports from people who saw abuse from it, so the two measure different things. Read both reasons before deciding. A high abuse confidence with no engine detections still means the address has been reported for real activity, and detections with no abuse reports can point to a file hosted on a shared address. Note which source said what in the ticket, check your own logs for the same window, and escalate on the stronger signal when your own logs confirm the traffic.
 
 
+### When a lookup returns nothing at all
+
+A lookup that comes back with no record is not a clean result, it is an absence of data. A new domain, a fresh IP, or a hash nobody has submitted yet can all return nothing while still being part of an attack. Record the result as no record found, not as clean, and check your own logs for the IOC before closing the ticket. If your logs show the IOC, escalate on your own sighting and note that the public sources had no record yet, so the next lookup has a reason to run again.
+
 ---
 
 ## IOC Types Supported
