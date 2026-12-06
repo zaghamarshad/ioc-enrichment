@@ -256,6 +256,10 @@ VirusTotal and AbuseIPDB can disagree on the same IP, with one clean and the oth
 
 A lookup that comes back with no record is not a clean result, it is an absence of data. A new domain, a fresh IP, or a hash nobody has submitted yet can all return nothing while still being part of an attack. Record the result as no record found, not as clean, and check your own logs for the IOC before closing the ticket. If your logs show the IOC, escalate on your own sighting and note that the public sources had no record yet, so the next lookup has a reason to run again.
 
+### When the IOC is a shortened link
+
+A short link hides the address it leads to, so scoring the short link alone says nothing about the real destination. Expand the link first and check both the short link and the address it leads to, and record both in the ticket. If the destination changes between checks, note the change and treat the newer destination as the one that matters.
+
 ---
 
 ## IOC Types Supported
