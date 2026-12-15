@@ -264,6 +264,10 @@ A short link hides the address it leads to, so scoring the short link alone says
 
 A file hash names the file itself, not the name it was saved under. If the same hash turns up with a different filename, it is the same file seen again, not a new one. Check the report from the first run before running a fresh lookup, and note both filenames in the ticket so the second sighting links back to the first. A renamed file does not need a new score unless the first result is old or the new sighting changes the picture, such as the file running on a different host. If the hash is the same but the file behaves differently, say so in the ticket, because a matching hash with different behaviour is worth a closer look.
 
+### When an IOC is copied from a screenshot
+
+An IOC copied by eye from a screenshot can carry a typing error, and one wrong character in a hash or domain checks a different indicator. Compare the typed value against the screenshot character by character before running it, and ask for the text version when you can. If the result comes back with no record, check the copy first before treating the indicator as unknown.
+
 ---
 
 ## IOC Types Supported
