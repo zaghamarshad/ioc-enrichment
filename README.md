@@ -268,6 +268,10 @@ A file hash names the file itself, not the name it was saved under. If the same 
 
 An IOC copied by eye from a screenshot can carry a typing error, and one wrong character in a hash or domain checks a different indicator. Compare the typed value against the screenshot character by character before running it, and ask for the text version when you can. If the result comes back with no record, check the copy first before treating the indicator as unknown.
 
+### When a domain is newly registered
+
+A domain registered in the last few weeks has little history for reputation sources to judge, so a clean or empty result means less than it would for an old domain. Note the registration date in the ticket when a source reports it, and weigh a new domain seen in a suspicious alert more carefully than the score alone suggests. A new domain is not proof of harm on its own, since legitimate services launch new domains too, so record the age as context next to the score rather than as a verdict.
+
 ---
 
 ## IOC Types Supported
