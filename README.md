@@ -272,6 +272,10 @@ An IOC copied by eye from a screenshot can carry a typing error, and one wrong c
 
 A domain registered in the last few weeks has little history for reputation sources to judge, so a clean or empty result means less than it would for an old domain. Note the registration date in the ticket when a source reports it, and weigh a new domain seen in a suspicious alert more carefully than the score alone suggests. A new domain is not proof of harm on its own, since legitimate services launch new domains too, so record the age as context next to the score rather than as a verdict.
 
+### When the IOC arrived in an email
+
+An email address on its own is not one of the types this tool checks, so do not score the address and call the message checked. Take the sending IP and the domain from the message headers, and check those instead, along with any link domain or attachment hash from the message. Keep the full headers with the report, because the display name and the visible From line can be spoofed, and the headers are what show where the message actually came from.
+
 ---
 
 ## IOC Types Supported
