@@ -276,6 +276,10 @@ A domain registered in the last few weeks has little history for reputation sour
 
 An email address on its own is not one of the types this tool checks, so do not score the address and call the message checked. Take the sending IP and the domain from the message headers, and check those instead, along with any link domain or attachment hash from the message. Keep the full headers with the report, because the display name and the visible From line can be spoofed, and the headers are what show where the message actually came from.
 
+### Record times with their time zone
+
+Write the alert time, the lookup time, and any first seen or last seen time from a source with the time zone attached, or convert them all to UTC before putting them in the ticket. Sources often report in UTC while a local log shows local time, and a gap of a few hours from that mismatch can make a fresh sighting look old, or an old one look fresh. One stated time zone for every time in the report keeps the order of events clear for whoever reads it next.
+
 ---
 
 ## IOC Types Supported
