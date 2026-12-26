@@ -316,3 +316,7 @@ Python · VirusTotal API · AbuseIPDB API · REST APIs · Threat Intelligence ·
 **Zagham Arshad**
 - LinkedIn: https://linkedin.com/in/zaghamarshad
 - GitHub: https://github.com/zaghamarshad
+
+### Sorting a batch by score
+
+After a batch run, read the reports from the highest score down, not in the order the IOCs sat in the CSV. Check the CRITICAL and HIGH reports against your own logs first, then work through the rest. Keep the original CSV with the reports, so a reader can still see which indicators were checked together and none is lost between the input list and the sorted review.
