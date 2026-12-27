@@ -280,6 +280,9 @@ An email address on its own is not one of the types this tool checks, so do not 
 
 Write the alert time, the lookup time, and any first seen or last seen time from a source with the time zone attached, or convert them all to UTC before putting them in the ticket. Sources often report in UTC while a local log shows local time, and a gap of a few hours from that mismatch can make a fresh sighting look old, or an old one look fresh. One stated time zone for every time in the report keeps the order of events clear for whoever reads it next.
 
+### When an IOC arrives defanged
+
+Indicators shared in tickets and reports are often defanged, such as hxxp in place of http or a dot written as [.]. Keep the defanged form in the ticket exactly as received, then refang a copy for the lookup and check each changed character before running it. Do not open the refanged link to test it. Note in the report that the original was defanged, so a later reader can match the result back to the shared indicator.
 ---
 
 ## IOC Types Supported
