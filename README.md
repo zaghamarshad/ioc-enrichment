@@ -283,6 +283,10 @@ Write the alert time, the lookup time, and any first seen or last seen time from
 ### When an IOC arrives defanged
 
 Indicators shared in tickets and reports are often defanged, such as hxxp in place of http or a dot written as [.]. Keep the defanged form in the ticket exactly as received, then refang a copy for the lookup and check each changed character before running it. Do not open the refanged link to test it. Note in the report that the original was defanged, so a later reader can match the result back to the shared indicator.
+
+### Record the port and protocol with an IP result
+
+An IP score says something about the address, not about the service your host talked to. Record the destination port, the protocol, and the direction of the traffic from the alert next to the score. The same address reached on a common web port reads differently from the same address reached on an unusual port, and the port is what tells the next analyst which service to check in the logs. If the alert does not carry the port, say so in the ticket instead of leaving the reader to assume it was checked.
 ---
 
 ## IOC Types Supported
